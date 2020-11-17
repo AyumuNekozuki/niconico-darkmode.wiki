@@ -1,0 +1,2 @@
+* Home
+  * _default.scssについて
